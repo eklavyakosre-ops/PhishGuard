@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard – AI-Powered Phishing URL Detector",
+  "description": "Detect suspicious URLs before they become a threat with explainable cybersecurity heuristics, threat indicator analysis, and risk scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
